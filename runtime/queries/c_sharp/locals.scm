@@ -30,6 +30,18 @@
 (class_declaration
   name: (identifier) @local.definition)
 
+(interface_declaration
+  name: (identifier) @local.definition)
+
+(record_declaration
+  name: (identifier) @local.definition)
+
+(struct_declaration
+  name: (identifier) @local.definition)
+
+(enum_declaration
+  name: (identifier) @local.definition)
+
 ; References
 (identifier) @local.reference
 
